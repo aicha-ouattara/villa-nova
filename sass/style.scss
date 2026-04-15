@@ -1,0 +1,278 @@
+// ============================================================
+// VARIABLES
+// ============================================================
+
+$primary: #1a1a4e;
+$accent:  #c9a84c;
+$bg:      #f5f0e8;
+$text:    #1a1a2e;
+$border:  #ddd5c0;
+$radius:  10px;
+
+
+// ============================================================
+// BASE
+// ============================================================
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: $bg;
+  color: $text;
+  margin: 0;
+}
+
+h1, h2 {
+  margin: 0;
+}
+
+.btn {
+  display: inline-block;
+  margin-bottom: 1rem;
+  padding: 0.5rem 1rem;
+  background: $primary;
+  color: white;
+  border: none;
+  border-radius: $radius;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-family: 'Poppins', sans-serif;
+
+  &:hover {
+    opacity: 0.9;
+  }
+}
+
+
+// ============================================================
+// NAVBAR
+// ============================================================
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: $primary;
+  padding: 1rem 2rem;
+
+  &__brand {
+    color: white;
+    font-size: 1.2rem;
+    font-family: 'Poppins', sans-serif;
+    text-decoration: none;
+    text-align: center;
+    flex: 1;
+  }
+
+  &__links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 1.5rem;
+
+    a {
+      color: white;
+      text-decoration: none;
+
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+}
+
+
+// ============================================================
+// HERO
+// ============================================================
+
+.hero {
+  background: $primary;
+  color: white;
+  padding: 3rem 2rem;
+  text-align: center;
+
+  &__title {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: $accent;
+  }
+
+  &__desc {
+    font-size: 1rem;
+    max-width: 700px;
+    margin: 0 auto;
+    opacity: 0.85;
+    line-height: 1.7;
+  }
+}
+
+
+// ============================================================
+// GRILLE ÉVÉNEMENTS
+// ============================================================
+
+.main {
+  padding: 2rem;
+
+  &--centered {
+    max-width: 800px;
+    margin: 0 auto;
+  }
+}
+
+.events {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+}
+
+
+// ============================================================
+// CARDS
+// ============================================================
+
+.card {
+  background: white;
+  border-radius: $radius;
+  padding: 1rem;
+  border: 1px solid $border;
+  transition: 0.2s;
+  cursor: pointer;
+  overflow: hidden;
+
+  &:hover {
+    transform: translateY(-3px);
+  }
+
+  &:focus {
+    outline: 3px solid $primary;
+    outline-offset: 2px;
+  }
+
+  &__image {
+    display: block;
+    height: 180px;
+    object-fit: cover;
+    margin: -1rem -1rem 1rem -1rem;
+    width: calc(100% + 2rem);
+  }
+
+  &__body {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+
+  &__title {
+    color: $primary;
+    font-size: 1rem;
+  }
+
+  &__date {
+    font-size: 0.85rem;
+    color: $accent;
+    font-weight: 600;
+  }
+
+  &__location {
+    font-size: 0.9rem;
+  }
+}
+
+
+// ============================================================
+// PAGE DÉTAIL
+// ============================================================
+
+.detail {
+  margin-top: 1rem;
+
+  &__image {
+    display: block;
+    width: calc(100% + 2rem);
+    max-height: 350px;
+    object-fit: cover;
+    border-radius: $radius $radius 0 0;
+    margin: -1rem -1rem 1rem -1rem;
+  }
+
+  &__title {
+    color: $primary;
+    font-size: 1.6rem;
+    margin-bottom: 0.5rem;
+  }
+
+  &__date {
+    font-size: 0.95rem;
+    color: $accent;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+  }
+
+  &__meta {
+    font-size: 0.95rem;
+    margin-bottom: 0.3rem;
+  }
+
+  &__desc {
+    margin-top: 1rem;
+    line-height: 1.7;
+  }
+}
+
+
+// ============================================================
+// FOOTER
+// ============================================================
+
+.footer {
+  text-align: center;
+  padding: 1.5rem;
+  margin-top: 3rem;
+  border-top: 1px solid $border;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+
+// ============================================================
+// RESPONSIVE
+// ============================================================
+
+@media (max-width: 1024px) {
+  .events {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 0.8rem;
+    padding: 1rem;
+    text-align: center;
+
+    &__brand {
+      font-size: 1rem;
+    }
+  }
+
+  .hero {
+    padding: 2rem 1rem;
+
+    &__title {
+      font-size: 1.4rem;
+    }
+  }
+
+  .main {
+    padding: 1rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .events {
+    grid-template-columns: 1fr;
+  }
+}
