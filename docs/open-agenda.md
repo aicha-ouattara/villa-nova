@@ -15,7 +15,7 @@ Ce guide décrit les étapes pour accéder aux données d'un agenda via l'API Op
 ## Étape 2 — Choisir un agenda / événement
 
 1. Depuis le tableau de bord, parcourez les agendas ouverts à la contribution
-2. Cliquez sur **"Voir"** à côté de l'agenda qui vous intéresse (ex : *Rendez-vous aux jardins 2026 : Centre-Val de Loire*)
+2. Cliquez sur **"QQQqÇÞÇÞVoir"** à côté de l'agenda qui vous intéresse (ex : *Rendez-vous aux jardins 2026 : Centre-Val de Loire*)
 3. Vous accédez à la page de l'agenda avec la liste de ses événements
 
 ---
